@@ -1,0 +1,9 @@
+venv/
+S001/
+__pycache__/
+*.pyc
+*.fif
+ica_results/
+ica_comparison/
+pca_analysis/
+component_analysis/
